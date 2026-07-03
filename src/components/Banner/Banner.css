@@ -1,0 +1,14 @@
+.Banner {
+	padding: 1rem;
+	border: 2px solid darkgreen;
+	background-color: green;
+	color: white;
+}
+
+.Banner-title {
+	margin: 0 0 0.5rem;
+}
+
+.Banner-message {
+	margin: 0;
+}

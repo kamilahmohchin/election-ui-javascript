@@ -1,0 +1,28 @@
+.Party-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  list-style: none;
+
+}
+
+
+.Party-link {
+  border-color: red;
+  border-width: 4px;
+  border-style: solid;
+  padding: 16px;
+  transition: 300ms transform;
+}
+
+a {
+  color:black
+}
+
+
+.Party-link:hover {
+  transform:scale(1.1);
+  transition: 150ms transform;
+
+}
+
